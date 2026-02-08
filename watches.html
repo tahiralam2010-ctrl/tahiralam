@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premium Time | Watches</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar (same as home) -->
+ <nav class="nav-menu">
+  <a href="index.html">Home</a>
+
+  <div class="dropdown">
+    <span class="dropbtn">Shop <span class="arrow">▼</span></span>
+    <div class="dropdown-content">
+      <div class="dropdown-row">
+        <div class="dropdown-column">
+          <h3>Watches</h3>
+          <a href="watches.html">All Watches</a>
+          <a href="#">Chronograph</a>
+          <a href="#">Automatic</a>
+        </div>
+        <div class="dropdown-column">
+          <h3>SHOP</h3>
+          
+          <a href="clothes.html">Hoodies</a>
+          <a href="watches.html">watches</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="cart.html">Cart 🛒</a>
+  <a href="contact.html">Contact</a>
+  <a href="satisfaction.html">Feedback</a>
+</nav>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Watches Section -->
+  <section class="products-section">
+    <div class="container">
+      <h2>⌚ Premium Time</h2>
+      <h2>Our Timepieces</h2>
+      <p class="section-subtitle">Timeless craftsmanship. Precision engineered. Made for the discerning.</p>
+
+      <div class="products">
+        <div class="product">
+          <img src="https://thumbs.dreamstime.com/b/stylish-men-s-gold-watch-black-strap-elegant-ile-black-material-stylish-men-s-gold-watch-black-strap-412944370.jpg" alt="Aether Chronograph">
+          <h3>Aether Chronograph</h3>
+          <h4>(premium quality lather starps with disigned black dile)
+          
+          </h4>
+          <p class="price">Rs4,299</p>
+          <button onclick="addToCart('Aether Chronograph', 4299)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+          <img src="https://content.abt.com/image.php/frederique-constant-watch-FC-303NN5B6B-front.jpg?image=/images/products/BDP_Images/frederique-constant-watch-FC-303NN5B6B-front.jpg&canvas=1&width=750&height=550" alt="Legacy Automatic">
+          <h3>Legacy Automatic</h3>
+          <p class="price">Rs3,199</p>
+          <button onclick="addToCart('Legacy Automatic', 3199)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+          <img src="https://i.ebayimg.com/images/g/QXYAAOSw5Rtmh43C/s-l1200.jpg" alt="Obsidian Perpetual">
+          <h3>Obsidian Perpetual</h3>
+          <p class="price">Rs5,800</p>
+        <center><button onclick="addToCart('Obsidian Perpetual', 5800)">Add to Cart</button></center>
+        </div>
+
+        <div class="product">
+          <img src="https://luxurytimenyc.com/cdn/shop/products/rolex-daytona-116505-black-index-pink-subdials-rose-gold-oyster-chronograph-811487.jpg?v=1768862917&width=1946" alt="Vanguard Chrono">
+          <h3>Vanguard Chrono</h3>
+          <p class="price">Rs6,950</p>
+          <button onclick="addToCart('Vanguard Chrono', 6950)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Premium Time. Luxury Redefined.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Simple mobile menu toggle -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Satisfaction | Premium Time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">⌚ Premium Time</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="watches.html">Watches</a>
+    <a href="clothes.html">Clothes</a>
+    <a href="cart.html">Cart 🛒</a>
+     <a href="contact.html">Contact</a>
+    <a href="satisfaction.html">Feedback</a>
+  </nav>
+</header>
+
+<section class="satisfaction">
+  <h2>Customer Feedback</h2>
+  <p>Your feedback helps us improve our premium service.</p>
+
+  <form id="feedbackForm">
+    <br>
+    <br>
+    <input type="text" id="name" placeholder="Your Name" required>
+    <br>
+    <br>
+
+    <select id="rating" required>
+      <option value="">Rate Us</option>
+      <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+      <option value="4">⭐⭐⭐⭐ Very Good</option>
+      <option value="3">⭐⭐⭐ Good</option>
+      <option value="2">⭐⭐ Fair</option>
+      <option value="1">⭐ Poor</option>
+    </select>
+    <br>
+    <br>
+
+    <textarea id="message" rows="4" placeholder="Your Feedback" required></textarea>
+<br>
+<br>
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <p id="responseMsg"></p>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+<footer>
+  <header>
+  <p>© 2026 Premium Time. Your Satisfaction Matters.</p>
+ </header>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Satisfaction | Premium Time</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav-menu">
+  <a href="index.html">Home</a>
+
+  <div class="dropdown">
+    <span class="dropbtn">Shop <span class="arrow">▼</span></span>
+    <div class="dropdown-content">
+      <div class="dropdown-row">
+        <div class="dropdown-column">
+          <h3>Watches</h3>
+          <a href="watches.html">All Watches</a>
+          <a href="#">Chronograph</a>
+          <a href="#">Automatic</a>
+        </div>
+        <div class="dropdown-column">
+          <h3>SHOP</h3>
+          
+          <a href="clothes.html">Hoodies</a>
+          <a href="watches.html">watches</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="cart.html">Cart 🛒</a>
+  <a href="contact.html">Contact</a>
+  <a href="satisfaction.html">Feedback</a>
+</nav>
+  <main class="feedback-page">
+    <section class="feedback-container">
+      <h1>Your Feedback Matters</h1>
+      <p>We truly value your opinion — it helps us deliver exceptional luxury experiences.</p>
+
+      <form id="feedbackForm" class="feedback-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label>Your Rating</label>
+          <div class="star-rating">
+            <input type="radio" id="star5" name="rating" value="5" required/>
+            <label for="star5" title="Excellent"></label>
+            <input type="radio" id="star4" name="rating" value="4"/>
+            <label for="star4" title="Very Good"></label>
+            <input type="radio" id="star3" name="rating" value="3"/>
+            <label for="star3" title="Good"></label>
+            <input type="radio" id="star2" name="rating" value="2"/>
+            <label for="star2" title="Fair"></label>
+            <input type="radio" id="star1" name="rating" value="1"/>
+            <label for="star1" title="Poor"></label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Thoughts</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your experience..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Feedback</button>
+      </form>
+
+      <p id="responseMsg" class="response-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Premium Time. Your Satisfaction Matters.</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('feedbackForm');
+    const msg = document.getElementById('responseMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Basic validation + fake submission
+      const rating = document.querySelector('input[name="rating"]:checked');
+      if (!rating) {
+        msg.textContent = "Please select a rating.";
+        msg.style.color = "#ff4d4d";
+        return;
+      }
+
+      msg.textContent = "Thank you for your feedback! We truly appreciate it. ❤️";
+      msg.style.color = "#ffd700";
+      msg.style.opacity = "1";
+
+      // Reset form after 4 seconds
+      setTimeout(() => {
+        form.reset();
+        msg.style.opacity = "0";
+      }, 4000);
+    });
+  </script>
+</body>
+</html>

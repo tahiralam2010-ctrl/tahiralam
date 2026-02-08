@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premium Time | watches</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Consider adding Google Fonts for better typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ <nav class="nav-menu">
+  <a href="index.html">Home</a>
+
+  <div class="dropdown">
+    <span class="dropbtn">Shop <span class="arrow">▼</span></span>
+    <div class="dropdown-content">
+      <div class="dropdown-row">
+        <div class="dropdown-column">
+          <h3>Watches</h3>
+          <a href="watches.html">All Watches</a>
+          <a href="#">Chronograph</a>
+          <a href="#">Automatic</a>
+        </div>
+        <div class="dropdown-column">
+          <h3>SHOP</h3>
+          
+          <a href="clothes.html">Hoodies</a>
+          <a href="watches.html">watches</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="cart.html">Cart 🛒</a>
+  <a href="contact.html">Contact</a>
+  <a href="satisfaction.html">Feedback</a>
+</nav>
+
+  <main>
+    <section class="hero-section">
+      <h1>Luxury Streetwear</h1>
+      <h1>⌚ Premium Time</h1>
+      <p>Timeless pieces. Elevated everyday.</p>
+    </section>
+
+    <section class="products-grid">
+      <div class="product-card">
+        <div class="product-image-wrapper">
+          <img src="d.jpg" alt="Premium Hoodie" loading="lazy">
+        </div>
+        <h3>Premium Hoodie</h3>
+        <p class="price">Rs149</p>
+        <button class="add-to-cart" 
+                data-name="Premium Hoodie" 
+                data-price="149">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-wrapper">
+          <img src="e.jpg" alt="Designer Hoodie" loading="lazy">
+        </div>
+        <h3>Designer Hoodie</h3>
+        <p class="price">Rs89</p>
+        <button class="add-to-cart" 
+                data-name="Designer Hoodie" 
+                data-price="89">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-wrapper">
+          <img src="f.jpg" alt="Signature Hoodie" loading="lazy">
+        </div>
+        <h3>Signature Hoodie</h3>
+        <p class="price">Rs89</p>
+        <button class="add-to-cart" 
+                data-name="Signature Hoodie" 
+                data-price="89">Add to Cart</button>
+      </div>
+
+      <!-- Add more cards here as needed -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Premium Time. Luxury Redefined.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Premium Time | Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Premium Time</h1>
+  
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="watches.html">Watches</a>
+    <a href="clothes.html">Clothes</a>
+    <a href="cart.html">Cart 🛒</a>
+     <a href="contact.html">Contact</a>
+      <a href="satisfaction.html">Feedback</a>
+  </nav>
+  
+</header>
+
+<section class="cart">
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3 id="total"></h3>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<footer>
+  <header>
+  <p>© 2026 Premium Time. Luxury Redefined.</p>
+  </header>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premium Time | Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ <nav class="nav-menu">
+  <a href="index.html">Home</a>
+
+  <div class="dropdown">
+    <span class="dropbtn">Shop <span class="arrow">▼</span></span>
+    <div class="dropdown-content">
+      <div class="dropdown-row">
+        <div class="dropdown-column">
+          <h3>Watches</h3>
+          <a href="watches.html">All Watches</a>
+          <a href="#">Chronograph</a>
+          <a href="#">Automatic</a>
+        </div>
+        <div class="dropdown-column">
+          <h3>SHOP</h3>
+          
+          <a href="clothes.html">Hoodies</a>
+          <a href="watches.html">watches</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="cart.html">Cart 🛒</a>
+  <a href="contact.html">Contact</a>
+  <a href="satisfaction.html">Feedback</a>
+</nav>
+
+  <main class="cart-page">
+    <section class="cart-container">
+      <h1>Your Cart</h1>
+
+      <div class="cart-content">
+        <!-- Left: Items list -->
+        <div class="cart-items">
+          <ul id="cartItems"></ul>
+
+          <div id="emptyCart" class="empty-state" style="display: none;">
+            <p>Your cart is empty.</p>
+            <a href="clothes.html" class="btn-primary">Continue Shopping</a>
+          </div>
+        </div>
+
+        <!-- Right: Summary (sticky on desktop) -->
+        <aside class="cart-summary">
+          <div class="summary-card">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="subtotal">Rs0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span>Calculated at checkout</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total</span>
+              <span id="total">Rs0.00</span>
+            </div>
+
+            <button class="btn-checkout">Proceed to Checkout</button>
+
+            <p class="secure-note">Secure checkout • Free returns within 30 days</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Premium Time. Luxury Redefined.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
